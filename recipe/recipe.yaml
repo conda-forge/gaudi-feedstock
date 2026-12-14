@@ -22,6 +22,8 @@ build:
     - osx
     # conda-forge Python lacks gdbm support, so dbm.sqlite3 (Python 3.13+) is needed for confdb2
     - match(python, "<3.13")
+    # Gaudi takes its C++ standard from ROOT and requires C++23 since v41.1
+    - match(root_cxx_standard, "<23")
   dynamic_linking:
     overlinking_behavior: error
     overdepending_behavior: error
