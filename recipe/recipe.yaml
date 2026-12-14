@@ -3,7 +3,7 @@ context:
   # string in this file, so `version` has to be the literal and `tag` derived
   # from it. With the dependency the other way round no substitution happens and
   # no version PR is ever opened.
-  version: "41.0"
+  version: "41.1"
   tag: ${{ "v" ~ (version | replace(".", "r")) }}
 
 package:
@@ -12,7 +12,7 @@ package:
 
 source:
   url: https://gitlab.cern.ch/gaudi/Gaudi/-/archive/${{ tag }}/Gaudi-${{ tag }}.tar.gz
-  sha256: 9d42bdc976927e470ccd712eb0bcd5cfdaa27e82fda896576cbeb023b23ecb7d
+  sha256: 3bc3f40eec785c4c75f2832c7466595d1505c277d9aad4cb3f768be1882280d5
 
 build:
   number: 0
