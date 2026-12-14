@@ -38,24 +38,6 @@ description = "List contents of all packages found in rattler-build build direct
 [feature.build.tasks.build]
 cmd = "rattler-build build --recipe recipe"
 description = "Build gaudi-feedstock directly (without setup scripts), no particular variant specified"
-[feature.build.tasks."build-linux_64_clhep2.4.4.0python3.13.____cp313root_base6.36.14root_cxx_standard20"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_clhep2.4.4.0python3.13.____cp313root_base6.36.14root_cxx_standard20.yaml --target-platform linux-64"
-description = "Build gaudi-feedstock with variant linux_64_clhep2.4.4.0python3.13.____cp313root_base6.36.14root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_64_clhep2.4.4.0python3.13.____cp313root_base6.36.14root_cxx_standard20"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_clhep2.4.4.0python3.13.____cp313root_base6.36.14root_cxx_standard20.yaml --target-platform linux-64"
-description = "Debug gaudi-feedstock with variant linux_64_clhep2.4.4.0python3.13.____cp313root_base6.36.14root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_64_clhep2.4.4.0python3.13.____cp313root_base6.36.14root_cxx_standard20"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_clhep2.4.4.0python3.13.____cp313root_base6.36.14root_cxx_standard20.yaml"
-description = "List contents of gaudi-feedstock packages built for variant linux_64_clhep2.4.4.0python3.13.____cp313root_base6.36.14root_cxx_standard20"
-[feature.build.tasks."build-linux_64_clhep2.4.4.0python3.13.____cp313root_base6.38.6root_cxx_standard20"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_clhep2.4.4.0python3.13.____cp313root_base6.38.6root_cxx_standard20.yaml --target-platform linux-64"
-description = "Build gaudi-feedstock with variant linux_64_clhep2.4.4.0python3.13.____cp313root_base6.38.6root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_64_clhep2.4.4.0python3.13.____cp313root_base6.38.6root_cxx_standard20"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_clhep2.4.4.0python3.13.____cp313root_base6.38.6root_cxx_standard20.yaml --target-platform linux-64"
-description = "Debug gaudi-feedstock with variant linux_64_clhep2.4.4.0python3.13.____cp313root_base6.38.6root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_64_clhep2.4.4.0python3.13.____cp313root_base6.38.6root_cxx_standard20"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_clhep2.4.4.0python3.13.____cp313root_base6.38.6root_cxx_standard20.yaml"
-description = "List contents of gaudi-feedstock packages built for variant linux_64_clhep2.4.4.0python3.13.____cp313root_base6.38.6root_cxx_standard20"
 [feature.build.tasks."build-linux_64_clhep2.4.4.0python3.13.____cp313root_base6.38.6root_cxx_standard23"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_clhep2.4.4.0python3.13.____cp313root_base6.38.6root_cxx_standard23.yaml --target-platform linux-64"
 description = "Build gaudi-feedstock with variant linux_64_clhep2.4.4.0python3.13.____cp313root_base6.38.6root_cxx_standard23 directly (without setup scripts)"
@@ -65,15 +47,6 @@ description = "Debug gaudi-feedstock with variant linux_64_clhep2.4.4.0python3.1
 [feature.build.tasks."inspect-linux_64_clhep2.4.4.0python3.13.____cp313root_base6.38.6root_cxx_standard23"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_clhep2.4.4.0python3.13.____cp313root_base6.38.6root_cxx_standard23.yaml"
 description = "List contents of gaudi-feedstock packages built for variant linux_64_clhep2.4.4.0python3.13.____cp313root_base6.38.6root_cxx_standard23"
-[feature.build.tasks."build-linux_64_clhep2.4.4.0python3.13.____cp313root_base6.40.4root_cxx_standard20"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_clhep2.4.4.0python3.13.____cp313root_base6.40.4root_cxx_standard20.yaml --target-platform linux-64"
-description = "Build gaudi-feedstock with variant linux_64_clhep2.4.4.0python3.13.____cp313root_base6.40.4root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_64_clhep2.4.4.0python3.13.____cp313root_base6.40.4root_cxx_standard20"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_clhep2.4.4.0python3.13.____cp313root_base6.40.4root_cxx_standard20.yaml --target-platform linux-64"
-description = "Debug gaudi-feedstock with variant linux_64_clhep2.4.4.0python3.13.____cp313root_base6.40.4root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_64_clhep2.4.4.0python3.13.____cp313root_base6.40.4root_cxx_standard20"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_clhep2.4.4.0python3.13.____cp313root_base6.40.4root_cxx_standard20.yaml"
-description = "List contents of gaudi-feedstock packages built for variant linux_64_clhep2.4.4.0python3.13.____cp313root_base6.40.4root_cxx_standard20"
 [feature.build.tasks."build-linux_64_clhep2.4.4.0python3.13.____cp313root_base6.40.4root_cxx_standard23"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_clhep2.4.4.0python3.13.____cp313root_base6.40.4root_cxx_standard23.yaml --target-platform linux-64"
 description = "Build gaudi-feedstock with variant linux_64_clhep2.4.4.0python3.13.____cp313root_base6.40.4root_cxx_standard23 directly (without setup scripts)"
@@ -83,24 +56,6 @@ description = "Debug gaudi-feedstock with variant linux_64_clhep2.4.4.0python3.1
 [feature.build.tasks."inspect-linux_64_clhep2.4.4.0python3.13.____cp313root_base6.40.4root_cxx_standard23"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_clhep2.4.4.0python3.13.____cp313root_base6.40.4root_cxx_standard23.yaml"
 description = "List contents of gaudi-feedstock packages built for variant linux_64_clhep2.4.4.0python3.13.____cp313root_base6.40.4root_cxx_standard23"
-[feature.build.tasks."build-linux_64_clhep2.4.4.0python3.14.____cp314root_base6.36.14root_cxx_standard20"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_clhep2.4.4.0python3.14.____cp314root_base6.36.14root_cxx_standard20.yaml --target-platform linux-64"
-description = "Build gaudi-feedstock with variant linux_64_clhep2.4.4.0python3.14.____cp314root_base6.36.14root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_64_clhep2.4.4.0python3.14.____cp314root_base6.36.14root_cxx_standard20"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_clhep2.4.4.0python3.14.____cp314root_base6.36.14root_cxx_standard20.yaml --target-platform linux-64"
-description = "Debug gaudi-feedstock with variant linux_64_clhep2.4.4.0python3.14.____cp314root_base6.36.14root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_64_clhep2.4.4.0python3.14.____cp314root_base6.36.14root_cxx_standard20"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_clhep2.4.4.0python3.14.____cp314root_base6.36.14root_cxx_standard20.yaml"
-description = "List contents of gaudi-feedstock packages built for variant linux_64_clhep2.4.4.0python3.14.____cp314root_base6.36.14root_cxx_standard20"
-[feature.build.tasks."build-linux_64_clhep2.4.4.0python3.14.____cp314root_base6.38.6root_cxx_standard20"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_clhep2.4.4.0python3.14.____cp314root_base6.38.6root_cxx_standard20.yaml --target-platform linux-64"
-description = "Build gaudi-feedstock with variant linux_64_clhep2.4.4.0python3.14.____cp314root_base6.38.6root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_64_clhep2.4.4.0python3.14.____cp314root_base6.38.6root_cxx_standard20"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_clhep2.4.4.0python3.14.____cp314root_base6.38.6root_cxx_standard20.yaml --target-platform linux-64"
-description = "Debug gaudi-feedstock with variant linux_64_clhep2.4.4.0python3.14.____cp314root_base6.38.6root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_64_clhep2.4.4.0python3.14.____cp314root_base6.38.6root_cxx_standard20"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_clhep2.4.4.0python3.14.____cp314root_base6.38.6root_cxx_standard20.yaml"
-description = "List contents of gaudi-feedstock packages built for variant linux_64_clhep2.4.4.0python3.14.____cp314root_base6.38.6root_cxx_standard20"
 [feature.build.tasks."build-linux_64_clhep2.4.4.0python3.14.____cp314root_base6.38.6root_cxx_standard23"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_clhep2.4.4.0python3.14.____cp314root_base6.38.6root_cxx_standard23.yaml --target-platform linux-64"
 description = "Build gaudi-feedstock with variant linux_64_clhep2.4.4.0python3.14.____cp314root_base6.38.6root_cxx_standard23 directly (without setup scripts)"
@@ -110,15 +65,6 @@ description = "Debug gaudi-feedstock with variant linux_64_clhep2.4.4.0python3.1
 [feature.build.tasks."inspect-linux_64_clhep2.4.4.0python3.14.____cp314root_base6.38.6root_cxx_standard23"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_clhep2.4.4.0python3.14.____cp314root_base6.38.6root_cxx_standard23.yaml"
 description = "List contents of gaudi-feedstock packages built for variant linux_64_clhep2.4.4.0python3.14.____cp314root_base6.38.6root_cxx_standard23"
-[feature.build.tasks."build-linux_64_clhep2.4.4.0python3.14.____cp314root_base6.40.4root_cxx_standard20"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_clhep2.4.4.0python3.14.____cp314root_base6.40.4root_cxx_standard20.yaml --target-platform linux-64"
-description = "Build gaudi-feedstock with variant linux_64_clhep2.4.4.0python3.14.____cp314root_base6.40.4root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_64_clhep2.4.4.0python3.14.____cp314root_base6.40.4root_cxx_standard20"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_clhep2.4.4.0python3.14.____cp314root_base6.40.4root_cxx_standard20.yaml --target-platform linux-64"
-description = "Debug gaudi-feedstock with variant linux_64_clhep2.4.4.0python3.14.____cp314root_base6.40.4root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_64_clhep2.4.4.0python3.14.____cp314root_base6.40.4root_cxx_standard20"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_clhep2.4.4.0python3.14.____cp314root_base6.40.4root_cxx_standard20.yaml"
-description = "List contents of gaudi-feedstock packages built for variant linux_64_clhep2.4.4.0python3.14.____cp314root_base6.40.4root_cxx_standard20"
 [feature.build.tasks."build-linux_64_clhep2.4.4.0python3.14.____cp314root_base6.40.4root_cxx_standard23"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_clhep2.4.4.0python3.14.____cp314root_base6.40.4root_cxx_standard23.yaml --target-platform linux-64"
 description = "Build gaudi-feedstock with variant linux_64_clhep2.4.4.0python3.14.____cp314root_base6.40.4root_cxx_standard23 directly (without setup scripts)"
@@ -128,24 +74,6 @@ description = "Debug gaudi-feedstock with variant linux_64_clhep2.4.4.0python3.1
 [feature.build.tasks."inspect-linux_64_clhep2.4.4.0python3.14.____cp314root_base6.40.4root_cxx_standard23"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_clhep2.4.4.0python3.14.____cp314root_base6.40.4root_cxx_standard23.yaml"
 description = "List contents of gaudi-feedstock packages built for variant linux_64_clhep2.4.4.0python3.14.____cp314root_base6.40.4root_cxx_standard23"
-[feature.build.tasks."build-linux_64_clhep2.4.7.2python3.13.____cp313root_base6.36.14root_cxx_standard20"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_clhep2.4.7.2python3.13.____cp313root_base6.36.14root_cxx_standard20.yaml --target-platform linux-64"
-description = "Build gaudi-feedstock with variant linux_64_clhep2.4.7.2python3.13.____cp313root_base6.36.14root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_64_clhep2.4.7.2python3.13.____cp313root_base6.36.14root_cxx_standard20"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_clhep2.4.7.2python3.13.____cp313root_base6.36.14root_cxx_standard20.yaml --target-platform linux-64"
-description = "Debug gaudi-feedstock with variant linux_64_clhep2.4.7.2python3.13.____cp313root_base6.36.14root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_64_clhep2.4.7.2python3.13.____cp313root_base6.36.14root_cxx_standard20"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_clhep2.4.7.2python3.13.____cp313root_base6.36.14root_cxx_standard20.yaml"
-description = "List contents of gaudi-feedstock packages built for variant linux_64_clhep2.4.7.2python3.13.____cp313root_base6.36.14root_cxx_standard20"
-[feature.build.tasks."build-linux_64_clhep2.4.7.2python3.13.____cp313root_base6.38.6root_cxx_standard20"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_clhep2.4.7.2python3.13.____cp313root_base6.38.6root_cxx_standard20.yaml --target-platform linux-64"
-description = "Build gaudi-feedstock with variant linux_64_clhep2.4.7.2python3.13.____cp313root_base6.38.6root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_64_clhep2.4.7.2python3.13.____cp313root_base6.38.6root_cxx_standard20"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_clhep2.4.7.2python3.13.____cp313root_base6.38.6root_cxx_standard20.yaml --target-platform linux-64"
-description = "Debug gaudi-feedstock with variant linux_64_clhep2.4.7.2python3.13.____cp313root_base6.38.6root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_64_clhep2.4.7.2python3.13.____cp313root_base6.38.6root_cxx_standard20"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_clhep2.4.7.2python3.13.____cp313root_base6.38.6root_cxx_standard20.yaml"
-description = "List contents of gaudi-feedstock packages built for variant linux_64_clhep2.4.7.2python3.13.____cp313root_base6.38.6root_cxx_standard20"
 [feature.build.tasks."build-linux_64_clhep2.4.7.2python3.13.____cp313root_base6.38.6root_cxx_standard23"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_clhep2.4.7.2python3.13.____cp313root_base6.38.6root_cxx_standard23.yaml --target-platform linux-64"
 description = "Build gaudi-feedstock with variant linux_64_clhep2.4.7.2python3.13.____cp313root_base6.38.6root_cxx_standard23 directly (without setup scripts)"
@@ -155,15 +83,6 @@ description = "Debug gaudi-feedstock with variant linux_64_clhep2.4.7.2python3.1
 [feature.build.tasks."inspect-linux_64_clhep2.4.7.2python3.13.____cp313root_base6.38.6root_cxx_standard23"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_clhep2.4.7.2python3.13.____cp313root_base6.38.6root_cxx_standard23.yaml"
 description = "List contents of gaudi-feedstock packages built for variant linux_64_clhep2.4.7.2python3.13.____cp313root_base6.38.6root_cxx_standard23"
-[feature.build.tasks."build-linux_64_clhep2.4.7.2python3.13.____cp313root_base6.40.4root_cxx_standard20"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_clhep2.4.7.2python3.13.____cp313root_base6.40.4root_cxx_standard20.yaml --target-platform linux-64"
-description = "Build gaudi-feedstock with variant linux_64_clhep2.4.7.2python3.13.____cp313root_base6.40.4root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_64_clhep2.4.7.2python3.13.____cp313root_base6.40.4root_cxx_standard20"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_clhep2.4.7.2python3.13.____cp313root_base6.40.4root_cxx_standard20.yaml --target-platform linux-64"
-description = "Debug gaudi-feedstock with variant linux_64_clhep2.4.7.2python3.13.____cp313root_base6.40.4root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_64_clhep2.4.7.2python3.13.____cp313root_base6.40.4root_cxx_standard20"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_clhep2.4.7.2python3.13.____cp313root_base6.40.4root_cxx_standard20.yaml"
-description = "List contents of gaudi-feedstock packages built for variant linux_64_clhep2.4.7.2python3.13.____cp313root_base6.40.4root_cxx_standard20"
 [feature.build.tasks."build-linux_64_clhep2.4.7.2python3.13.____cp313root_base6.40.4root_cxx_standard23"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_clhep2.4.7.2python3.13.____cp313root_base6.40.4root_cxx_standard23.yaml --target-platform linux-64"
 description = "Build gaudi-feedstock with variant linux_64_clhep2.4.7.2python3.13.____cp313root_base6.40.4root_cxx_standard23 directly (without setup scripts)"
@@ -173,24 +92,6 @@ description = "Debug gaudi-feedstock with variant linux_64_clhep2.4.7.2python3.1
 [feature.build.tasks."inspect-linux_64_clhep2.4.7.2python3.13.____cp313root_base6.40.4root_cxx_standard23"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_clhep2.4.7.2python3.13.____cp313root_base6.40.4root_cxx_standard23.yaml"
 description = "List contents of gaudi-feedstock packages built for variant linux_64_clhep2.4.7.2python3.13.____cp313root_base6.40.4root_cxx_standard23"
-[feature.build.tasks."build-linux_64_clhep2.4.7.2python3.14.____cp314root_base6.36.14root_cxx_standard20"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_clhep2.4.7.2python3.14.____cp314root_base6.36.14root_cxx_standard20.yaml --target-platform linux-64"
-description = "Build gaudi-feedstock with variant linux_64_clhep2.4.7.2python3.14.____cp314root_base6.36.14root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_64_clhep2.4.7.2python3.14.____cp314root_base6.36.14root_cxx_standard20"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_clhep2.4.7.2python3.14.____cp314root_base6.36.14root_cxx_standard20.yaml --target-platform linux-64"
-description = "Debug gaudi-feedstock with variant linux_64_clhep2.4.7.2python3.14.____cp314root_base6.36.14root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_64_clhep2.4.7.2python3.14.____cp314root_base6.36.14root_cxx_standard20"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_clhep2.4.7.2python3.14.____cp314root_base6.36.14root_cxx_standard20.yaml"
-description = "List contents of gaudi-feedstock packages built for variant linux_64_clhep2.4.7.2python3.14.____cp314root_base6.36.14root_cxx_standard20"
-[feature.build.tasks."build-linux_64_clhep2.4.7.2python3.14.____cp314root_base6.38.6root_cxx_standard20"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_clhep2.4.7.2python3.14.____cp314root_base6.38.6root_cxx_standard20.yaml --target-platform linux-64"
-description = "Build gaudi-feedstock with variant linux_64_clhep2.4.7.2python3.14.____cp314root_base6.38.6root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_64_clhep2.4.7.2python3.14.____cp314root_base6.38.6root_cxx_standard20"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_clhep2.4.7.2python3.14.____cp314root_base6.38.6root_cxx_standard20.yaml --target-platform linux-64"
-description = "Debug gaudi-feedstock with variant linux_64_clhep2.4.7.2python3.14.____cp314root_base6.38.6root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_64_clhep2.4.7.2python3.14.____cp314root_base6.38.6root_cxx_standard20"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_clhep2.4.7.2python3.14.____cp314root_base6.38.6root_cxx_standard20.yaml"
-description = "List contents of gaudi-feedstock packages built for variant linux_64_clhep2.4.7.2python3.14.____cp314root_base6.38.6root_cxx_standard20"
 [feature.build.tasks."build-linux_64_clhep2.4.7.2python3.14.____cp314root_base6.38.6root_cxx_standard23"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_clhep2.4.7.2python3.14.____cp314root_base6.38.6root_cxx_standard23.yaml --target-platform linux-64"
 description = "Build gaudi-feedstock with variant linux_64_clhep2.4.7.2python3.14.____cp314root_base6.38.6root_cxx_standard23 directly (without setup scripts)"
@@ -200,15 +101,6 @@ description = "Debug gaudi-feedstock with variant linux_64_clhep2.4.7.2python3.1
 [feature.build.tasks."inspect-linux_64_clhep2.4.7.2python3.14.____cp314root_base6.38.6root_cxx_standard23"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_clhep2.4.7.2python3.14.____cp314root_base6.38.6root_cxx_standard23.yaml"
 description = "List contents of gaudi-feedstock packages built for variant linux_64_clhep2.4.7.2python3.14.____cp314root_base6.38.6root_cxx_standard23"
-[feature.build.tasks."build-linux_64_clhep2.4.7.2python3.14.____cp314root_base6.40.4root_cxx_standard20"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_clhep2.4.7.2python3.14.____cp314root_base6.40.4root_cxx_standard20.yaml --target-platform linux-64"
-description = "Build gaudi-feedstock with variant linux_64_clhep2.4.7.2python3.14.____cp314root_base6.40.4root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_64_clhep2.4.7.2python3.14.____cp314root_base6.40.4root_cxx_standard20"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_clhep2.4.7.2python3.14.____cp314root_base6.40.4root_cxx_standard20.yaml --target-platform linux-64"
-description = "Debug gaudi-feedstock with variant linux_64_clhep2.4.7.2python3.14.____cp314root_base6.40.4root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_64_clhep2.4.7.2python3.14.____cp314root_base6.40.4root_cxx_standard20"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_clhep2.4.7.2python3.14.____cp314root_base6.40.4root_cxx_standard20.yaml"
-description = "List contents of gaudi-feedstock packages built for variant linux_64_clhep2.4.7.2python3.14.____cp314root_base6.40.4root_cxx_standard20"
 [feature.build.tasks."build-linux_64_clhep2.4.7.2python3.14.____cp314root_base6.40.4root_cxx_standard23"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_clhep2.4.7.2python3.14.____cp314root_base6.40.4root_cxx_standard23.yaml --target-platform linux-64"
 description = "Build gaudi-feedstock with variant linux_64_clhep2.4.7.2python3.14.____cp314root_base6.40.4root_cxx_standard23 directly (without setup scripts)"
@@ -218,24 +110,6 @@ description = "Debug gaudi-feedstock with variant linux_64_clhep2.4.7.2python3.1
 [feature.build.tasks."inspect-linux_64_clhep2.4.7.2python3.14.____cp314root_base6.40.4root_cxx_standard23"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_clhep2.4.7.2python3.14.____cp314root_base6.40.4root_cxx_standard23.yaml"
 description = "List contents of gaudi-feedstock packages built for variant linux_64_clhep2.4.7.2python3.14.____cp314root_base6.40.4root_cxx_standard23"
-[feature.build.tasks."build-linux_aarch64_clhep2.4.4.0python3.13.____cp313root_base6.36.14root_cxx_standard20"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_clhep2.4.4.0python3.13.____cp313root_base6.36.14root_cxx_standard20.yaml --target-platform linux-aarch64"
-description = "Build gaudi-feedstock with variant linux_aarch64_clhep2.4.4.0python3.13.____cp313root_base6.36.14root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_aarch64_clhep2.4.4.0python3.13.____cp313root_base6.36.14root_cxx_standard20"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_clhep2.4.4.0python3.13.____cp313root_base6.36.14root_cxx_standard20.yaml --target-platform linux-aarch64"
-description = "Debug gaudi-feedstock with variant linux_aarch64_clhep2.4.4.0python3.13.____cp313root_base6.36.14root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_aarch64_clhep2.4.4.0python3.13.____cp313root_base6.36.14root_cxx_standard20"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_clhep2.4.4.0python3.13.____cp313root_base6.36.14root_cxx_standard20.yaml"
-description = "List contents of gaudi-feedstock packages built for variant linux_aarch64_clhep2.4.4.0python3.13.____cp313root_base6.36.14root_cxx_standard20"
-[feature.build.tasks."build-linux_aarch64_clhep2.4.4.0python3.13.____cp313root_base6.38.6root_cxx_standard20"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_clhep2.4.4.0python3.13.____cp313root_base6.38.6root_cxx_standard20.yaml --target-platform linux-aarch64"
-description = "Build gaudi-feedstock with variant linux_aarch64_clhep2.4.4.0python3.13.____cp313root_base6.38.6root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_aarch64_clhep2.4.4.0python3.13.____cp313root_base6.38.6root_cxx_standard20"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_clhep2.4.4.0python3.13.____cp313root_base6.38.6root_cxx_standard20.yaml --target-platform linux-aarch64"
-description = "Debug gaudi-feedstock with variant linux_aarch64_clhep2.4.4.0python3.13.____cp313root_base6.38.6root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_aarch64_clhep2.4.4.0python3.13.____cp313root_base6.38.6root_cxx_standard20"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_clhep2.4.4.0python3.13.____cp313root_base6.38.6root_cxx_standard20.yaml"
-description = "List contents of gaudi-feedstock packages built for variant linux_aarch64_clhep2.4.4.0python3.13.____cp313root_base6.38.6root_cxx_standard20"
 [feature.build.tasks."build-linux_aarch64_clhep2.4.4.0python3.13.____cp313root_base6.38.6root_cxx_standard23"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_clhep2.4.4.0python3.13.____cp313root_base6.38.6root_cxx_standard23.yaml --target-platform linux-aarch64"
 description = "Build gaudi-feedstock with variant linux_aarch64_clhep2.4.4.0python3.13.____cp313root_base6.38.6root_cxx_standard23 directly (without setup scripts)"
@@ -245,15 +119,6 @@ description = "Debug gaudi-feedstock with variant linux_aarch64_clhep2.4.4.0pyth
 [feature.build.tasks."inspect-linux_aarch64_clhep2.4.4.0python3.13.____cp313root_base6.38.6root_cxx_standard23"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_clhep2.4.4.0python3.13.____cp313root_base6.38.6root_cxx_standard23.yaml"
 description = "List contents of gaudi-feedstock packages built for variant linux_aarch64_clhep2.4.4.0python3.13.____cp313root_base6.38.6root_cxx_standard23"
-[feature.build.tasks."build-linux_aarch64_clhep2.4.4.0python3.13.____cp313root_base6.40.4root_cxx_standard20"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_clhep2.4.4.0python3.13.____cp313root_base6.40.4root_cxx_standard20.yaml --target-platform linux-aarch64"
-description = "Build gaudi-feedstock with variant linux_aarch64_clhep2.4.4.0python3.13.____cp313root_base6.40.4root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_aarch64_clhep2.4.4.0python3.13.____cp313root_base6.40.4root_cxx_standard20"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_clhep2.4.4.0python3.13.____cp313root_base6.40.4root_cxx_standard20.yaml --target-platform linux-aarch64"
-description = "Debug gaudi-feedstock with variant linux_aarch64_clhep2.4.4.0python3.13.____cp313root_base6.40.4root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_aarch64_clhep2.4.4.0python3.13.____cp313root_base6.40.4root_cxx_standard20"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_clhep2.4.4.0python3.13.____cp313root_base6.40.4root_cxx_standard20.yaml"
-description = "List contents of gaudi-feedstock packages built for variant linux_aarch64_clhep2.4.4.0python3.13.____cp313root_base6.40.4root_cxx_standard20"
 [feature.build.tasks."build-linux_aarch64_clhep2.4.4.0python3.13.____cp313root_base6.40.4root_cxx_standard23"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_clhep2.4.4.0python3.13.____cp313root_base6.40.4root_cxx_standard23.yaml --target-platform linux-aarch64"
 description = "Build gaudi-feedstock with variant linux_aarch64_clhep2.4.4.0python3.13.____cp313root_base6.40.4root_cxx_standard23 directly (without setup scripts)"
@@ -263,24 +128,6 @@ description = "Debug gaudi-feedstock with variant linux_aarch64_clhep2.4.4.0pyth
 [feature.build.tasks."inspect-linux_aarch64_clhep2.4.4.0python3.13.____cp313root_base6.40.4root_cxx_standard23"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_clhep2.4.4.0python3.13.____cp313root_base6.40.4root_cxx_standard23.yaml"
 description = "List contents of gaudi-feedstock packages built for variant linux_aarch64_clhep2.4.4.0python3.13.____cp313root_base6.40.4root_cxx_standard23"
-[feature.build.tasks."build-linux_aarch64_clhep2.4.4.0python3.14.____cp314root_base6.36.14root_cxx_standard20"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_clhep2.4.4.0python3.14.____cp314root_base6.36.14root_cxx_standard20.yaml --target-platform linux-aarch64"
-description = "Build gaudi-feedstock with variant linux_aarch64_clhep2.4.4.0python3.14.____cp314root_base6.36.14root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_aarch64_clhep2.4.4.0python3.14.____cp314root_base6.36.14root_cxx_standard20"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_clhep2.4.4.0python3.14.____cp314root_base6.36.14root_cxx_standard20.yaml --target-platform linux-aarch64"
-description = "Debug gaudi-feedstock with variant linux_aarch64_clhep2.4.4.0python3.14.____cp314root_base6.36.14root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_aarch64_clhep2.4.4.0python3.14.____cp314root_base6.36.14root_cxx_standard20"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_clhep2.4.4.0python3.14.____cp314root_base6.36.14root_cxx_standard20.yaml"
-description = "List contents of gaudi-feedstock packages built for variant linux_aarch64_clhep2.4.4.0python3.14.____cp314root_base6.36.14root_cxx_standard20"
-[feature.build.tasks."build-linux_aarch64_clhep2.4.4.0python3.14.____cp314root_base6.38.6root_cxx_standard20"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_clhep2.4.4.0python3.14.____cp314root_base6.38.6root_cxx_standard20.yaml --target-platform linux-aarch64"
-description = "Build gaudi-feedstock with variant linux_aarch64_clhep2.4.4.0python3.14.____cp314root_base6.38.6root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_aarch64_clhep2.4.4.0python3.14.____cp314root_base6.38.6root_cxx_standard20"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_clhep2.4.4.0python3.14.____cp314root_base6.38.6root_cxx_standard20.yaml --target-platform linux-aarch64"
-description = "Debug gaudi-feedstock with variant linux_aarch64_clhep2.4.4.0python3.14.____cp314root_base6.38.6root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_aarch64_clhep2.4.4.0python3.14.____cp314root_base6.38.6root_cxx_standard20"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_clhep2.4.4.0python3.14.____cp314root_base6.38.6root_cxx_standard20.yaml"
-description = "List contents of gaudi-feedstock packages built for variant linux_aarch64_clhep2.4.4.0python3.14.____cp314root_base6.38.6root_cxx_standard20"
 [feature.build.tasks."build-linux_aarch64_clhep2.4.4.0python3.14.____cp314root_base6.38.6root_cxx_standard23"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_clhep2.4.4.0python3.14.____cp314root_base6.38.6root_cxx_standard23.yaml --target-platform linux-aarch64"
 description = "Build gaudi-feedstock with variant linux_aarch64_clhep2.4.4.0python3.14.____cp314root_base6.38.6root_cxx_standard23 directly (without setup scripts)"
@@ -290,15 +137,6 @@ description = "Debug gaudi-feedstock with variant linux_aarch64_clhep2.4.4.0pyth
 [feature.build.tasks."inspect-linux_aarch64_clhep2.4.4.0python3.14.____cp314root_base6.38.6root_cxx_standard23"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_clhep2.4.4.0python3.14.____cp314root_base6.38.6root_cxx_standard23.yaml"
 description = "List contents of gaudi-feedstock packages built for variant linux_aarch64_clhep2.4.4.0python3.14.____cp314root_base6.38.6root_cxx_standard23"
-[feature.build.tasks."build-linux_aarch64_clhep2.4.4.0python3.14.____cp314root_base6.40.4root_cxx_standard20"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_clhep2.4.4.0python3.14.____cp314root_base6.40.4root_cxx_standard20.yaml --target-platform linux-aarch64"
-description = "Build gaudi-feedstock with variant linux_aarch64_clhep2.4.4.0python3.14.____cp314root_base6.40.4root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_aarch64_clhep2.4.4.0python3.14.____cp314root_base6.40.4root_cxx_standard20"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_clhep2.4.4.0python3.14.____cp314root_base6.40.4root_cxx_standard20.yaml --target-platform linux-aarch64"
-description = "Debug gaudi-feedstock with variant linux_aarch64_clhep2.4.4.0python3.14.____cp314root_base6.40.4root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_aarch64_clhep2.4.4.0python3.14.____cp314root_base6.40.4root_cxx_standard20"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_clhep2.4.4.0python3.14.____cp314root_base6.40.4root_cxx_standard20.yaml"
-description = "List contents of gaudi-feedstock packages built for variant linux_aarch64_clhep2.4.4.0python3.14.____cp314root_base6.40.4root_cxx_standard20"
 [feature.build.tasks."build-linux_aarch64_clhep2.4.4.0python3.14.____cp314root_base6.40.4root_cxx_standard23"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_clhep2.4.4.0python3.14.____cp314root_base6.40.4root_cxx_standard23.yaml --target-platform linux-aarch64"
 description = "Build gaudi-feedstock with variant linux_aarch64_clhep2.4.4.0python3.14.____cp314root_base6.40.4root_cxx_standard23 directly (without setup scripts)"
@@ -308,24 +146,6 @@ description = "Debug gaudi-feedstock with variant linux_aarch64_clhep2.4.4.0pyth
 [feature.build.tasks."inspect-linux_aarch64_clhep2.4.4.0python3.14.____cp314root_base6.40.4root_cxx_standard23"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_clhep2.4.4.0python3.14.____cp314root_base6.40.4root_cxx_standard23.yaml"
 description = "List contents of gaudi-feedstock packages built for variant linux_aarch64_clhep2.4.4.0python3.14.____cp314root_base6.40.4root_cxx_standard23"
-[feature.build.tasks."build-linux_aarch64_clhep2.4.7.2python3.13.____cp313root_base6.36.14root_cxx_standard20"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_clhep2.4.7.2python3.13.____cp313root_base6.36.14root_cxx_standard20.yaml --target-platform linux-aarch64"
-description = "Build gaudi-feedstock with variant linux_aarch64_clhep2.4.7.2python3.13.____cp313root_base6.36.14root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_aarch64_clhep2.4.7.2python3.13.____cp313root_base6.36.14root_cxx_standard20"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_clhep2.4.7.2python3.13.____cp313root_base6.36.14root_cxx_standard20.yaml --target-platform linux-aarch64"
-description = "Debug gaudi-feedstock with variant linux_aarch64_clhep2.4.7.2python3.13.____cp313root_base6.36.14root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_aarch64_clhep2.4.7.2python3.13.____cp313root_base6.36.14root_cxx_standard20"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_clhep2.4.7.2python3.13.____cp313root_base6.36.14root_cxx_standard20.yaml"
-description = "List contents of gaudi-feedstock packages built for variant linux_aarch64_clhep2.4.7.2python3.13.____cp313root_base6.36.14root_cxx_standard20"
-[feature.build.tasks."build-linux_aarch64_clhep2.4.7.2python3.13.____cp313root_base6.38.6root_cxx_standard20"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_clhep2.4.7.2python3.13.____cp313root_base6.38.6root_cxx_standard20.yaml --target-platform linux-aarch64"
-description = "Build gaudi-feedstock with variant linux_aarch64_clhep2.4.7.2python3.13.____cp313root_base6.38.6root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_aarch64_clhep2.4.7.2python3.13.____cp313root_base6.38.6root_cxx_standard20"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_clhep2.4.7.2python3.13.____cp313root_base6.38.6root_cxx_standard20.yaml --target-platform linux-aarch64"
-description = "Debug gaudi-feedstock with variant linux_aarch64_clhep2.4.7.2python3.13.____cp313root_base6.38.6root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_aarch64_clhep2.4.7.2python3.13.____cp313root_base6.38.6root_cxx_standard20"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_clhep2.4.7.2python3.13.____cp313root_base6.38.6root_cxx_standard20.yaml"
-description = "List contents of gaudi-feedstock packages built for variant linux_aarch64_clhep2.4.7.2python3.13.____cp313root_base6.38.6root_cxx_standard20"
 [feature.build.tasks."build-linux_aarch64_clhep2.4.7.2python3.13.____cp313root_base6.38.6root_cxx_standard23"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_clhep2.4.7.2python3.13.____cp313root_base6.38.6root_cxx_standard23.yaml --target-platform linux-aarch64"
 description = "Build gaudi-feedstock with variant linux_aarch64_clhep2.4.7.2python3.13.____cp313root_base6.38.6root_cxx_standard23 directly (without setup scripts)"
@@ -335,15 +155,6 @@ description = "Debug gaudi-feedstock with variant linux_aarch64_clhep2.4.7.2pyth
 [feature.build.tasks."inspect-linux_aarch64_clhep2.4.7.2python3.13.____cp313root_base6.38.6root_cxx_standard23"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_clhep2.4.7.2python3.13.____cp313root_base6.38.6root_cxx_standard23.yaml"
 description = "List contents of gaudi-feedstock packages built for variant linux_aarch64_clhep2.4.7.2python3.13.____cp313root_base6.38.6root_cxx_standard23"
-[feature.build.tasks."build-linux_aarch64_clhep2.4.7.2python3.13.____cp313root_base6.40.4root_cxx_standard20"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_clhep2.4.7.2python3.13.____cp313root_base6.40.4root_cxx_standard20.yaml --target-platform linux-aarch64"
-description = "Build gaudi-feedstock with variant linux_aarch64_clhep2.4.7.2python3.13.____cp313root_base6.40.4root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_aarch64_clhep2.4.7.2python3.13.____cp313root_base6.40.4root_cxx_standard20"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_clhep2.4.7.2python3.13.____cp313root_base6.40.4root_cxx_standard20.yaml --target-platform linux-aarch64"
-description = "Debug gaudi-feedstock with variant linux_aarch64_clhep2.4.7.2python3.13.____cp313root_base6.40.4root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_aarch64_clhep2.4.7.2python3.13.____cp313root_base6.40.4root_cxx_standard20"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_clhep2.4.7.2python3.13.____cp313root_base6.40.4root_cxx_standard20.yaml"
-description = "List contents of gaudi-feedstock packages built for variant linux_aarch64_clhep2.4.7.2python3.13.____cp313root_base6.40.4root_cxx_standard20"
 [feature.build.tasks."build-linux_aarch64_clhep2.4.7.2python3.13.____cp313root_base6.40.4root_cxx_standard23"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_clhep2.4.7.2python3.13.____cp313root_base6.40.4root_cxx_standard23.yaml --target-platform linux-aarch64"
 description = "Build gaudi-feedstock with variant linux_aarch64_clhep2.4.7.2python3.13.____cp313root_base6.40.4root_cxx_standard23 directly (without setup scripts)"
@@ -353,24 +164,6 @@ description = "Debug gaudi-feedstock with variant linux_aarch64_clhep2.4.7.2pyth
 [feature.build.tasks."inspect-linux_aarch64_clhep2.4.7.2python3.13.____cp313root_base6.40.4root_cxx_standard23"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_clhep2.4.7.2python3.13.____cp313root_base6.40.4root_cxx_standard23.yaml"
 description = "List contents of gaudi-feedstock packages built for variant linux_aarch64_clhep2.4.7.2python3.13.____cp313root_base6.40.4root_cxx_standard23"
-[feature.build.tasks."build-linux_aarch64_clhep2.4.7.2python3.14.____cp314root_base6.36.14root_cxx_standard20"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_clhep2.4.7.2python3.14.____cp314root_base6.36.14root_cxx_standard20.yaml --target-platform linux-aarch64"
-description = "Build gaudi-feedstock with variant linux_aarch64_clhep2.4.7.2python3.14.____cp314root_base6.36.14root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_aarch64_clhep2.4.7.2python3.14.____cp314root_base6.36.14root_cxx_standard20"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_clhep2.4.7.2python3.14.____cp314root_base6.36.14root_cxx_standard20.yaml --target-platform linux-aarch64"
-description = "Debug gaudi-feedstock with variant linux_aarch64_clhep2.4.7.2python3.14.____cp314root_base6.36.14root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_aarch64_clhep2.4.7.2python3.14.____cp314root_base6.36.14root_cxx_standard20"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_clhep2.4.7.2python3.14.____cp314root_base6.36.14root_cxx_standard20.yaml"
-description = "List contents of gaudi-feedstock packages built for variant linux_aarch64_clhep2.4.7.2python3.14.____cp314root_base6.36.14root_cxx_standard20"
-[feature.build.tasks."build-linux_aarch64_clhep2.4.7.2python3.14.____cp314root_base6.38.6root_cxx_standard20"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_clhep2.4.7.2python3.14.____cp314root_base6.38.6root_cxx_standard20.yaml --target-platform linux-aarch64"
-description = "Build gaudi-feedstock with variant linux_aarch64_clhep2.4.7.2python3.14.____cp314root_base6.38.6root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_aarch64_clhep2.4.7.2python3.14.____cp314root_base6.38.6root_cxx_standard20"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_clhep2.4.7.2python3.14.____cp314root_base6.38.6root_cxx_standard20.yaml --target-platform linux-aarch64"
-description = "Debug gaudi-feedstock with variant linux_aarch64_clhep2.4.7.2python3.14.____cp314root_base6.38.6root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_aarch64_clhep2.4.7.2python3.14.____cp314root_base6.38.6root_cxx_standard20"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_clhep2.4.7.2python3.14.____cp314root_base6.38.6root_cxx_standard20.yaml"
-description = "List contents of gaudi-feedstock packages built for variant linux_aarch64_clhep2.4.7.2python3.14.____cp314root_base6.38.6root_cxx_standard20"
 [feature.build.tasks."build-linux_aarch64_clhep2.4.7.2python3.14.____cp314root_base6.38.6root_cxx_standard23"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_clhep2.4.7.2python3.14.____cp314root_base6.38.6root_cxx_standard23.yaml --target-platform linux-aarch64"
 description = "Build gaudi-feedstock with variant linux_aarch64_clhep2.4.7.2python3.14.____cp314root_base6.38.6root_cxx_standard23 directly (without setup scripts)"
@@ -380,15 +173,6 @@ description = "Debug gaudi-feedstock with variant linux_aarch64_clhep2.4.7.2pyth
 [feature.build.tasks."inspect-linux_aarch64_clhep2.4.7.2python3.14.____cp314root_base6.38.6root_cxx_standard23"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_clhep2.4.7.2python3.14.____cp314root_base6.38.6root_cxx_standard23.yaml"
 description = "List contents of gaudi-feedstock packages built for variant linux_aarch64_clhep2.4.7.2python3.14.____cp314root_base6.38.6root_cxx_standard23"
-[feature.build.tasks."build-linux_aarch64_clhep2.4.7.2python3.14.____cp314root_base6.40.4root_cxx_standard20"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_clhep2.4.7.2python3.14.____cp314root_base6.40.4root_cxx_standard20.yaml --target-platform linux-aarch64"
-description = "Build gaudi-feedstock with variant linux_aarch64_clhep2.4.7.2python3.14.____cp314root_base6.40.4root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_aarch64_clhep2.4.7.2python3.14.____cp314root_base6.40.4root_cxx_standard20"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_clhep2.4.7.2python3.14.____cp314root_base6.40.4root_cxx_standard20.yaml --target-platform linux-aarch64"
-description = "Debug gaudi-feedstock with variant linux_aarch64_clhep2.4.7.2python3.14.____cp314root_base6.40.4root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_aarch64_clhep2.4.7.2python3.14.____cp314root_base6.40.4root_cxx_standard20"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_clhep2.4.7.2python3.14.____cp314root_base6.40.4root_cxx_standard20.yaml"
-description = "List contents of gaudi-feedstock packages built for variant linux_aarch64_clhep2.4.7.2python3.14.____cp314root_base6.40.4root_cxx_standard20"
 [feature.build.tasks."build-linux_aarch64_clhep2.4.7.2python3.14.____cp314root_base6.40.4root_cxx_standard23"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_clhep2.4.7.2python3.14.____cp314root_base6.40.4root_cxx_standard23.yaml --target-platform linux-aarch64"
 description = "Build gaudi-feedstock with variant linux_aarch64_clhep2.4.7.2python3.14.____cp314root_base6.40.4root_cxx_standard23 directly (without setup scripts)"
