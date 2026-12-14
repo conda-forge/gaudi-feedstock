@@ -124,13 +124,12 @@ tests:
         # exercises cppyy: the import resolves cppyy.gbl.DataObject, which is
         # what needs Boost's headers at runtime
         - GaudiPython
-        # needs pydantic, which Gaudi.Exec only imports lazily
-        - Gaudi.Exec.options
       pip_check: true
   - package_contents:
       strict: true
       bin:
         - Gaudi
+        - gaudiexec
       lib:
         - GaudiKernel
         - GaudiPluginService
@@ -163,6 +162,16 @@ tests:
       # Loading a Gaudi class through ROOT exercises the dictionaries and the
       # rootmap, which install next to the libraries rather than with the plugins
       - root -l -b -q -e 'if (TClass::GetClass("DataObject") == nullptr) { std::cerr << "Failed to load DataObject" << std::endl; return 1; } return 0;'
+  - files:
+      recipe:
+        - tests/gaudiexec/
+    script:
+      # Run a job through gaudiexec, which loads the YAML options, validates
+      # them with pydantic against the function's Options type hint, and then
+      # runs the configuration it returns
+      - cd tests/gaudiexec
+      - gaudiexec job:job options.yaml 2>&1 | tee run.log
+      - grep -q "Application Manager Terminated successfully" run.log
 
 about:
   homepage: https://gitlab.cern.ch/gaudi/Gaudi
