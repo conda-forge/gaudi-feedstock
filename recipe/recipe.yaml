@@ -47,7 +47,9 @@ build:
     # Exclude cmake.test_dummyGaudiDownstreamProject - requires vdt/ROOT
     # development dependencies not available in test install environmet
     # Gaudi tests are flaky on resource constrained environments to retry up to three times
-    - ctest --output-on-failure -E 'cmake\.test_dummyGaudiDownstreamProject' --repeat until-pass:3 -j${CPU_COUNT} --test-dir build
+    # NO_COLOR: CI sets FORCE_COLOR, which makes Gaudi.Exec (and argparse on
+    # Python 3.14) emit ANSI codes that the gaudiexec tests don't expect
+    - NO_COLOR=1 ctest --output-on-failure -E 'cmake\.test_dummyGaudiDownstreamProject' --repeat until-pass:3 -j${CPU_COUNT} --test-dir build
     # Both of these are host-environment files the build writes into $PREFIX,
     # where they would be packaged as ours: CPython caches pytest-cov's
     # bytecode next to the host copy, and ROOT stamps lib/modules.timestamp
