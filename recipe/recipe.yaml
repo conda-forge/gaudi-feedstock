@@ -15,7 +15,7 @@ source:
   sha256: 9d42bdc976927e470ccd712eb0bcd5cfdaa27e82fda896576cbeb023b23ecb7d
 
 build:
-  number: 0
+  number: 1
   skip:
     - win
     # Skip macOS for now due to lack of upstream support
