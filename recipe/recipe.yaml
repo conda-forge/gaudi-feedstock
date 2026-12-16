@@ -155,6 +155,7 @@ tests:
         - lib/python*/site-packages/TinyExperiment/**
         - lib/python*/site-packages/Configurables.py
         - lib/python*/site-packages/__pycache__/*
+        - etc/conda/test-files/gaudi/**
   - script:
       # Configure and run a real job: this resolves the ApplicationMgr factory
       # through the plugin service, so it proves the .components files under
