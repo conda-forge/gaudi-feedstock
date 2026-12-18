@@ -3,7 +3,7 @@ context:
   # string in this file, so `version` has to be the literal and `tag` derived
   # from it. With the dependency the other way round no substitution happens and
   # no version PR is ever opened.
-  version: "41.0"
+  version: "41.1"
   tag: ${{ "v" ~ (version | replace(".", "r")) }}
 
 package:
@@ -12,7 +12,7 @@ package:
 
 source:
   url: https://gitlab.cern.ch/gaudi/Gaudi/-/archive/${{ tag }}/Gaudi-${{ tag }}.tar.gz
-  sha256: 9d42bdc976927e470ccd712eb0bcd5cfdaa27e82fda896576cbeb023b23ecb7d
+  sha256: 3bc3f40eec785c4c75f2832c7466595d1505c277d9aad4cb3f768be1882280d5
 
 build:
   number: 0
@@ -22,6 +22,8 @@ build:
     - osx
     # conda-forge Python lacks gdbm support, so dbm.sqlite3 (Python 3.13+) is needed for confdb2
     - match(python, "<3.13")
+    # Gaudi takes its C++ standard from ROOT and requires C++23 since v41.1
+    - match(root_cxx_standard, "<23")
   dynamic_linking:
     overlinking_behavior: error
     overdepending_behavior: error
@@ -45,7 +47,9 @@ build:
     # Exclude cmake.test_dummyGaudiDownstreamProject - requires vdt/ROOT
     # development dependencies not available in test install environmet
     # Gaudi tests are flaky on resource constrained environments to retry up to three times
-    - ctest --output-on-failure -E 'cmake\.test_dummyGaudiDownstreamProject' --repeat until-pass:3 -j${CPU_COUNT} --test-dir build
+    # NO_COLOR: CI sets FORCE_COLOR, which makes Gaudi.Exec (and argparse on
+    # Python 3.14) emit ANSI codes that the gaudiexec tests don't expect
+    - NO_COLOR=1 ctest --output-on-failure -E 'cmake\.test_dummyGaudiDownstreamProject' --repeat until-pass:3 -j${CPU_COUNT} --test-dir build
     # Both of these are host-environment files the build writes into $PREFIX,
     # where they would be packaged as ours: CPython caches pytest-cov's
     # bytecode next to the host copy, and ROOT stamps lib/modules.timestamp
@@ -84,6 +88,7 @@ requirements:
     - pytest-cov
     - coverage
     - pyyaml
+    - pydantic >=2
     - networkx
     - libboost-devel
     - libboost-python-devel
@@ -108,6 +113,10 @@ requirements:
     # proxy, and several of them include Boost, so the headers have to be
     # present at runtime or `import GaudiPython` segfaults inside cling
     - libboost-headers
+    # Gaudi.Exec (the gaudiexec command) loads options with pyyaml and
+    # validates them with pydantic
+    - pydantic >=2
+    - pyyaml >=6.0.1
 
 tests:
   - python:
@@ -122,6 +131,7 @@ tests:
       strict: true
       bin:
         - Gaudi
+        - gaudiexec
       lib:
         - GaudiKernel
         - GaudiPluginService
@@ -145,6 +155,7 @@ tests:
         - lib/python*/site-packages/TinyExperiment/**
         - lib/python*/site-packages/Configurables.py
         - lib/python*/site-packages/__pycache__/*
+        - etc/conda/test-files/gaudi/**
   - script:
       # Configure and run a real job: this resolves the ApplicationMgr factory
       # through the plugin service, so it proves the .components files under
@@ -154,6 +165,16 @@ tests:
       # Loading a Gaudi class through ROOT exercises the dictionaries and the
       # rootmap, which install next to the libraries rather than with the plugins
       - root -l -b -q -e 'if (TClass::GetClass("DataObject") == nullptr) { std::cerr << "Failed to load DataObject" << std::endl; return 1; } return 0;'
+  - files:
+      recipe:
+        - tests/gaudiexec/
+    script:
+      # Run a job through gaudiexec, which loads the YAML options, validates
+      # them with pydantic against the function's Options type hint, and then
+      # runs the configuration it returns
+      - cd tests/gaudiexec
+      - gaudiexec job:job options.yaml 2>&1 | tee run.log
+      - grep -q "Application Manager Terminated successfully" run.log
 
 about:
   homepage: https://gitlab.cern.ch/gaudi/Gaudi
